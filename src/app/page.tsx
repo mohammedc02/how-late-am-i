@@ -1,7 +1,4 @@
-import { AirportSelector } from "@/Components/AiportSelector";
-import { Button } from "@/Components/Button";
-import { DepartureSelector } from "@/Components/DepartureSelector";
-import Image from "next/image";
+import { SelectorSection } from "@/Components/Selection/SelectorSection";
 
 export default function Home() {
   return (
@@ -9,27 +6,19 @@ export default function Home() {
       <div className="relative z-10 min-h-screen flex items-center justify-center p-4">
         <div className="w-full max-w-2xl">
           <div className="text-center mb-12">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
               When Should You
               <br />
-              <span className="text-5xl">
+              <span className="text-4xl md:text-6xl">
                 be at the Airport?
               </span>
             </h1>
-            <p className="text-xl max-w-lg mx-auto">
+            <p className="text-lg md:text-xl max-w-lg mx-auto">
               Take a look at how when you should get to the airport depending on your departure time.
             </p>
           </div>
 
-          <div className="rounded-2xl p-8 md:p-10 border">
-            <div className="flex flex-row justify-between space-y-8">
-              <AirportSelector />
-              <DepartureSelector />
-            </div>
-            <div className ="flex justify-center">
-            <Button>Calculate</Button>
-            </div>
-          </div>
+          <SelectorSection/>
 
           <div className="text-center mt-8">
             <p className="text-sm text-muted-foreground">
